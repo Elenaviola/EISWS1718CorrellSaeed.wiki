@@ -10,3 +10,27 @@
 **Wobei wir Probleme/Schwierigkeiten hatten:**
 - /
 ________________________________________________________________________________________________________________
+**18.10.17**
+
+**Was wir uns für den heutigen Tag vorgenommen haben:**
+- Ideenfindung, Brainstorming, Recherche
+
+**Was wir heute geschafft haben:**
+- Ideenfindung, Brainstorming, Recherche
+- Wir haben zwei Ideen gefunden
+
+**Wobei wir Probleme/Schwierigkeiten hatten:**
+- /
+________________________________________________________________________________________________________________
+**19.10.17**
+
+**Was wir uns für den heutigen Tag vorgenommen haben:**
+- für jede Idee ein Exposé fertig zu machen (also 2.Exposés)
+
+**Was wir heute geschafft haben:**
+- beide Exposé fertig gestellt
+
+**Wobei wir Probleme/Schwierigkeiten hatten:**
+- /
+________________________________________________________________________________________________________________
+
