@@ -1,0 +1,2 @@
+**23.10.2017 Feedback zu den Exposés**
+Das erste Exposé zu "What´sInside" eignet sich nicht für das EiS Projekt, da dieses Problem schon gelöst ist. Das zweite Exposé zu "MemoriseMe" ist noch zu großgefächert und wir sollten ein Teilproblem genauer spezifizieren.
