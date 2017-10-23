@@ -33,4 +33,15 @@ ________________________________________________________________________________
 **Wobei wir Probleme/Schwierigkeiten hatten:**
 - /
 ________________________________________________________________________________________________________________
+**23.10.17**
 
+**Was wir uns für den heutigen Tag vorgenommen haben:**
+- Fragen im Beratungstermin klären
+- Exposé ggf. überarbeiten
+
+**Was wir heute geschafft haben:**
+- Fragen geklärt
+- Teilproblem ausgesucht und Exposé überarbeitet
+
+**Wobei wir Probleme/Schwierigkeiten hatten:**
+- ein geeignetes Teilproblem auszusuchen
