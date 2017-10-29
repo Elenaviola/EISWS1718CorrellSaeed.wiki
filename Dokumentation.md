@@ -45,3 +45,32 @@ ________________________________________________________________________________
 
 **Wobei wir Probleme/Schwierigkeiten hatten:**
 - ein geeignetes Teilproblem auszusuchen
+________________________________________________________________________________________________________________
+**24.10.17**
+
+**Was wir uns für den heutigen Tag vorgenommen haben:**
+- Aufgabenbereiche aufgeteilt 
+- von Zuhause aus arbeiten
+
+**Was wir heute geschafft haben:**
+- An den Aufgaben gearbeitet
+
+**Wobei wir Probleme/Schwierigkeiten hatten:**
+- /
+________________________________________________________________________________________________________________
+**27.10.17**
+
+**Was wir uns für den heutigen Tag vorgenommen haben:**
+- Weiter an den Aufgaben für das Konzept arbeiten
+- Idee spezialisieren 
+- Exposé hochladen
+
+**Was wir heute geschafft haben:**
+- Weiter gearbeitet
+- Exposé hochgeladen
+- Idee spezialisiert
+
+**Wobei wir Probleme/Schwierigkeiten hatten:**
+- eine Idee zu finden, die es nicht schon gibt
+
+
