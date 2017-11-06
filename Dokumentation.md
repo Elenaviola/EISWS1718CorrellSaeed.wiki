@@ -73,4 +73,17 @@ ________________________________________________________________________________
 **Wobei wir Probleme/Schwierigkeiten hatten:**
 - eine Idee zu finden, die es nicht schon gibt
 
+________________________________________________________________________________________________________________
+**06.11.17**
 
+**Was wir uns für den heutigen Tag vorgenommen haben:**
+- Konzept fertigstellen
+- Projektplan komplett fertigstellen
+- RapidPrototyping
+
+**Was wir heute geschafft haben:**
+- Projektplan komplett fertiggestellt
+- Konzept 9/10 fertig
+
+**Wobei wir Probleme/Schwierigkeiten hatten:**
+- /
