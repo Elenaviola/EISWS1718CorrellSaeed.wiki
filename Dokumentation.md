@@ -64,14 +64,18 @@ ________________________________________________________________________________
 - Weiter an den Aufgaben für das Konzept arbeiten
 - Idee spezialisieren 
 - Exposé hochladen
+- Projektplan fertig stellen
+- mit Konzept anfangen
 
 **Was wir heute geschafft haben:**
 - Weiter gearbeitet
 - Exposé hochgeladen
 - Idee spezialisiert
+- Projektplan fertig
 
 **Wobei wir Probleme/Schwierigkeiten hatten:**
 - eine Idee zu finden, die es nicht schon gibt
+
 
 
 ________________________________________________________________________________________________________________
