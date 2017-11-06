@@ -73,6 +73,20 @@ ________________________________________________________________________________
 **Wobei wir Probleme/Schwierigkeiten hatten:**
 - eine Idee zu finden, die es nicht schon gibt
 
+
+________________________________________________________________________________________________________________
+**30.10.2017 - 05.11.2017**
+
+**Was wir uns für die folgenden Tag vorgenommen haben:**
+- am Konzept arbeiten
+
+**Was wir geschafft haben:**
+- zugeteilte Aufgaben erledigt
+- am Konzept gearbeitet
+
+**Wobei wir Probleme/Schwierigkeiten hatten:**
+- /
+
 ________________________________________________________________________________________________________________
 **06.11.17**
 
