@@ -97,7 +97,7 @@ ________________________________________________________________________________
 **Was wir uns für den heutigen Tag vorgenommen haben:**
 - Konzept fertigstellen
 - Projektplan komplett fertigstellen
-- RapidPrototyping
+- RapidPrototyping: MySQL Datenbank erstellen
 
 **Was wir heute geschafft haben:**
 - Projektplan komplett fertiggestellt
@@ -105,3 +105,17 @@ ________________________________________________________________________________
 
 **Wobei wir Probleme/Schwierigkeiten hatten:**
 - /
+_____________________________________________________________________________________________________________________
+**07.11.17 - 10.11.17**
+**Was wir uns für den Zeitraum vorgenommen haben:**
+- Verbesserung des Konzeptes
+- Rapid Prototyping: Client HTML, CSS & JS
+- Verknüpfung von HTML und MySQL
+
+**Was wir geschafft haben:**
+- Implementierung Client HTML, CSS & zum Teil JS
+- Konzept fertiggestellt
+
+**Wobei wir Probleme/Schwierigkeiten hatten:**
+- Ausgabe der MySQL Abfrage auf der Website
+
